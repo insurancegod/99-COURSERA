@@ -11,8 +11,8 @@ curl https://api.github.com/repos/ibm-developer-skills-network/mcino-Introductio
     "label": "insurancegod:bug-fix-revert",
     "ref": "bug-fix-revert",
     "repo": {
-      "full_name": "insurancegod/mcino-Introduction-to-Git-and-GitHub",
-      "html_url": "https://github.com/insurancegod/mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "insurancegod/github-final-project",
+      "html_url": "https://github.com/insurancegod/github-final-project",
       "fork": true
     }
   },

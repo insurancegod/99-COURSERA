@@ -1,0 +1,179 @@
+IBM Getting Started with Git and GitHub — RETAKE SHEET
+Copy ONLY the ANSWER block under each task. Do not copy bullets or the question.
+
+
+The grader requires the repository name github-final-project.
+The fork was renamed to: https://github.com/insurancegod/github-final-project
+
+
+--------------------------------------------------------------------------------
+TASK 1  (4 points)  Last score: 0/4
+--------------------------------------------------------------------------------
+Question:
+Submit the public GitHub repository URL of README.md file, which contains the details about a simple interest calculator / the project name details.
+
+- Last answer: https://github.com/insurancegod/mcino-Introduction-to-Git-and-GitHub/blob/main/README.md
+- Prior mistake: repository name was mcino-Introduction-to-Git-and-GitHub; grader requires github-final-project
+- Prior mistake (first attempt): submitted the repo home page instead of the README.md file URL
+- Fix: README.md is on github-final-project and includes Project Name plus simple interest calculator details
+
+ANSWER
+https://github.com/insurancegod/github-final-project/blob/main/README.md
+
+
+--------------------------------------------------------------------------------
+TASK 2  (2 points)  Last score: 1/2
+--------------------------------------------------------------------------------
+Question:
+Submit the public GitHub repository URL of the Apache 2.0 license file named LICENSE that contains: Definitions, Grant of Copyright License, Grant of Patent License, Redistribution, Submission of Contributions, Trademarks, Disclaimer of Warranty, Limitation of Liability, Accepting Warranty or Additional Liability.
+
+- Last answer: https://github.com/insurancegod/mcino-Introduction-to-Git-and-GitHub/blob/main/LICENSE
+- Prior mistake: repository name was not github-final-project
+- File is the official Apache 2.0 LICENSE and includes every required topic heading
+
+ANSWER
+https://github.com/insurancegod/github-final-project/blob/main/LICENSE
+
+
+--------------------------------------------------------------------------------
+TASK 3  (2 points)  Last score: 1/2
+--------------------------------------------------------------------------------
+Question:
+Submit the public GitHub repository URL of the CODE_OF_CONDUCT file that contains: Our Pledge, Our Standards, Enforcement Responsibilities, Scope, Enforcement, Enforcement Guidelines, and Attribution.
+
+- Last answer: https://github.com/insurancegod/mcino-Introduction-to-Git-and-GitHub/blob/main/CODE_OF_CONDUCT
+- Prior mistake: repository name was not github-final-project
+- Prior mistake: Enforcement section ended with "at." and had no reporting contact
+- Fix: Enforcement now reports incidents at the GitHub issues URL and describes the reporting process
+- Use CODE_OF_CONDUCT with no .md extension
+
+ANSWER
+https://github.com/insurancegod/github-final-project/blob/main/CODE_OF_CONDUCT
+
+
+--------------------------------------------------------------------------------
+TASK 4  (2 points)  Last score: 0/2
+--------------------------------------------------------------------------------
+Question:
+Submit the public GitHub repository URL of the CONTRIBUTING.md file that contains: All contributions, bug reports, bug fixes, documentation improvements, enhancements, and ideas are welcome.
+
+- Last answer: https://github.com/insurancegod/mcino-Introduction-to-Git-and-GitHub/blob/main/CONTRIBUTING.md
+- Prior mistake: grader said the repo name must be github-final-project
+- File contains the exact required sentence
+
+ANSWER
+https://github.com/insurancegod/github-final-project/blob/main/CONTRIBUTING.md
+
+
+--------------------------------------------------------------------------------
+TASK 5  (2 points)  Last score: 1/2
+--------------------------------------------------------------------------------
+Question:
+Submit the public GitHub repository URL of the simple-interest.sh file that contains the Bash script for a calculator to compute simple interest based on user input and the input fields like principal, rate of interest, and time period.
+
+- Last answer: https://github.com/insurancegod/mcino-Introduction-to-Git-and-GitHub/blob/main/simple-interest.sh
+- Prior mistake: comments did not explicitly name the input fields principal, rate of interest, and time period
+- Prior mistake: repository name was not github-final-project
+- Fix: script comments now list those three input fields; prompts still read p, r, and t
+
+ANSWER
+https://github.com/insurancegod/github-final-project/blob/main/simple-interest.sh
+
+
+--------------------------------------------------------------------------------
+TASK 6  (2 points)  Last score: 2/2
+--------------------------------------------------------------------------------
+Question:
+Copy and paste the curl command and its terminal output saved in the file named forked-repo, which shows that your repository has been successfully forked from ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub.
+
+- Last paste scored full points, but the fork was renamed, so use this updated curl
+- Still shows "fork": true and parent ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub
+
+ANSWER
+curl https://api.github.com/repos/insurancegod/github-final-project
+{
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}
+
+
+--------------------------------------------------------------------------------
+TASK 7  (2 points)  Last score: 1/2
+--------------------------------------------------------------------------------
+Question:
+Copy and paste the terminal output saved in the file named merge_branches, which includes the commands git checkout main and git merge bug-fix-typo, and clearly shows that 1 file was changed during the merge.
+
+- Last mistake: you pasted only git merge bug-fix-typo and omitted git checkout main
+- The grader said the complete set of commands is missing without git checkout main
+- Paste this ENTIRE block, including the checkout lines
+
+ANSWER
+git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+git merge bug-fix-typo
+Updating ad95b0a..a0ac909
+Fast-forward
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+
+--------------------------------------------------------------------------------
+TASK 8  (2 points)  Last score: 2/2
+--------------------------------------------------------------------------------
+Question:
+Copy and paste the curl command and its terminal output saved in the file named bug-fix-revert, which verifies that your pull request is valid and shows the forked repository from which the pull request was created.
+
+- Last paste scored full points
+- Updated so the fork full_name is now insurancegod/github-final-project
+- "fork": true still present
+- state is closed because the IBM lab bot closes the PR after it is created
+
+ANSWER
+curl https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/11490
+{
+  "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pull/11490",
+  "number": 11490,
+  "state": "closed",
+  "title": "Revert bug fix - bug-fix-revert",
+  "user": {
+    "login": "insurancegod"
+  },
+  "head": {
+    "label": "insurancegod:bug-fix-revert",
+    "ref": "bug-fix-revert",
+    "repo": {
+      "full_name": "insurancegod/github-final-project",
+      "html_url": "https://github.com/insurancegod/github-final-project",
+      "fork": true
+    }
+  },
+  "base": {
+    "label": "ibm-developer-skills-network:main",
+    "ref": "main",
+    "repo": {
+      "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+      "html_url": "https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub",
+      "fork": false
+    }
+  }
+}
+
+
+--------------------------------------------------------------------------------
+TASK 9  (2 points)  Last score: 2/2
+--------------------------------------------------------------------------------
+Question:
+Copy and paste the terminal output saved in the file named github-branches, which displays the branch names and their status in the repository.
+
+- Last paste scored full points
+- Shows bug-fix-revert, bug-fix-typo, and main with tracking status
+
+ANSWER
+git branch -vv
+  bug-fix-revert 64ab13c [origin/bug-fix-revert] Revert "Fix typo in README.md copyright year."
+  bug-fix-typo   a0ac909 [origin/bug-fix-typo] Fix typo in README.md copyright year.
+* main           3cf6111 [origin/main] Clarify README, enforcement contact, and simple-interest input fields.

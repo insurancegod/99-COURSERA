@@ -1,4 +1,4 @@
-curl https://api.github.com/repos/insurancegod/mcino-Introduction-to-Git-and-GitHub
+curl https://api.github.com/repos/insurancegod/github-final-project
 {
   "fork": true,
   "parent": {
